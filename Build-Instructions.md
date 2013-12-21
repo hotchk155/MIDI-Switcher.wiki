@@ -77,7 +77,7 @@ Solder the terminal strips, making sure the connection port faces the outside of
 Now add the larger capacitor C4, again checking the polarity is correct.
 <img src="https://raw.github.com/hotchk155/MIDI-Switcher/master/images/023.JPG"><br>
 
-Add the voltage regulator and insert the IC's into their sockets. With the ICs it can sometimes help to press them sideways against a flat surface to slightly bend the row of legs inwards, making them an easier fit to the socket. Be gentle with them and insert them the correct way around.
+Add the voltage regulator and insert the IC's into their sockets. With the ICs it can sometimes help to press them sideways against a flat surface to slightly bend the row of legs inwards, making them an easier fit to the socket. Be gentle with them and insert them the correct way around. Once again please note that the left-hand transistor array (IC3) is fitted the opposite way around to IC2. The notch for IC3 is at the bottom.
 <img src="https://raw.github.com/hotchk155/MIDI-Switcher/master/images/024.JPG"><br>
 
 Finally add the feet - and we're done!
