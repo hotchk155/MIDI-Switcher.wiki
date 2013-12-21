@@ -65,10 +65,20 @@ Here is how the notches (and the ICs you insert into them) need to be aligned. P
 Solder the smaller electrolytic capacitor, C5, making sure you solder it the correct way around. Just like an LED the longer lead of the capacitor is the Anode (+). The Cathode (-) is also indicated by a white stripe on the can. The symbol on the PCB clearly indicates the Anode hole.
 <img src="https://raw.github.com/hotchk155/MIDI-Switcher/master/images/019.JPG"><br>
 
-Now we will add the terminal blocks.
+Now we will add the terminal blocks. These "stack", clipping together via little lugs and grooves. 
 <img src="https://raw.github.com/hotchk155/MIDI-Switcher/master/images/020.JPG"><br>
+
+It will be easier to clip them together before soldering them to the board. Stack eight of the terminal blocks into two strips of four, as shown.
 <img src="https://raw.github.com/hotchk155/MIDI-Switcher/master/images/021.JPG"><br>
+
+Solder the terminal strips, making sure the connection port faces the outside of the board...
 <img src="https://raw.github.com/hotchk155/MIDI-Switcher/master/images/022.JPG"><br>
+
+Now add the larger capacitor C4, again checking the polarity is correct.
 <img src="https://raw.github.com/hotchk155/MIDI-Switcher/master/images/023.JPG"><br>
+
+Add the voltage regulator
 <img src="https://raw.github.com/hotchk155/MIDI-Switcher/master/images/024.JPG"><br>
+
+Finally add the feet - and we're done!
 <img src="https://raw.github.com/hotchk155/MIDI-Switcher/master/images/025.JPG"><br>
