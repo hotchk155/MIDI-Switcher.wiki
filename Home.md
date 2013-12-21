@@ -4,3 +4,5 @@
 * [What's in the kit](https://github.com/hotchk155/MIDI-Switcher/wiki/Kit-Contents)
 * [User Manual](https://github.com/hotchk155/MIDI-Switcher/blob/master/docs/midi-switcher.pdf?raw=true)
 * [Java Configuration Application](https://github.com/hotchk155/MIDI-Switcher/blob/master/application/midi-switcher-config.jar?raw=true)
+* [Design Info](https://github.com/hotchk155/MIDI-Switcher/wiki/Design-Information)
+* [Source Repository](https://github.com/hotchk155/MIDI-Switcher)
